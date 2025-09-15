@@ -1,0 +1,18 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/Chaitanya2872/api-gateway.git
+[submodule "config-server"]
+	path = config-server
+	url = https://github.com/Chaitanya2872/config-server.git
+[submodule "eureka-server"]
+	path = eureka-server
+	url = https://github.com/Chaitanya2872/eurekaserv.git
+[submodule "inventory-service"]
+	path = inventory-service
+	url = https://github.com/Chaitanya2872/inven_serv.git
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/Chaitanya2872/user_serve.git
+[submodule "analytics-service"]
+	path = analytics-service
+	url = https://github.com/Chaitanya2872/analytics-service.git
